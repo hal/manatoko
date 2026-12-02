@@ -21,7 +21,7 @@ interface Network {
      * Becomes the host part of the URL to the standalone HAL console.
      *
      * Must be part of the allowed origins defined in the <a
-     * href="https://github.com/hal/wildfly/blob/main/Dockerfile#L9"<code>DockerFile</code></a> of
+     * href="https://github.com/hal-legacy/wildfly/blob/main/Dockerfile#L9"<code>DockerFile</code></a> of
      * <code>quay.io/halconsole/wildfly</code>.
      */
     String HAL = "hal";
