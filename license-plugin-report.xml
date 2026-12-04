@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<licensePluginReport goal="FORMAT" timestamp="1796337165621">
+<licensePluginReport goal="FORMAT" timestamp="1796385042786">
     <module artifactId="manatoko-parent" groupId="org.jboss.hal" version="0.0.2"/>
     <files>
         <file path=".serena/project.yml" result="NOOP"/>
@@ -38,6 +38,7 @@
         <file path="container/src/main/java/org/jboss/hal/testsuite/container/WildFlyContainer.java" result="NOOP"/>
         <file path="container/src/main/resources/container.properties" result="NOOP"/>
         <file path="container/src/main/resources/logback-test.xml" result="NOOP"/>
+        <file path="dco.txt" result="NOOP"/>
         <file path="depgraph.sh" result="NOOP"/>
         <file path="environment/pom.xml" result="NOOP"/>
         <file path="environment/src/main/java/org/jboss/hal/testsuite/environment/Environment.java" result="NOOP"/>
