@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<licensePluginReport goal="FORMAT" timestamp="1796385042786">
+<licensePluginReport goal="FORMAT" timestamp="1796446535612">
     <module artifactId="manatoko-parent" groupId="org.jboss.hal" version="0.0.2"/>
     <files>
         <file path=".serena/project.yml" result="NOOP"/>
+        <file path="CODEOWNERS" result="UNKNOWN"/>
         <file path="arquillian/pom.xml" result="NOOP"/>
         <file path="arquillian/src/main/java/org/jboss/hal/testsuite/arquillian/ManatokoEnricher.java" result="NOOP"/>
         <file path="arquillian/src/main/java/org/jboss/hal/testsuite/arquillian/ManatokoExtension.java" result="NOOP"/>
